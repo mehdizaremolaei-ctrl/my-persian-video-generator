@@ -1,0 +1,15 @@
+
+VOICE: fa-IR-DilaraNeural
+MUSIC:
+
+---
+IMAGE: cinematic aerial shot of a modern city at sunrise, realistic photography, dramatic golden morning light
+گاهی یک ایده ساده می‌تواند شروع یک اتفاق بزرگ باشد. دنیای امروز با سرعت زیادی در حال تغییر است و هوش مصنوعی به ما کمک می‌کند کارهایی را انجام دهیم که تا همین چند سال پیش غیرممکن به نظر می‌رسیدند.
+
+---
+IMAGE: cinematic close-up of a person working on a computer in a dark modern studio, realistic film lighting
+تصور کنید فقط با نوشتن چند خط متن بتوانید یک ویدیوی کامل بسازید؛ با صدای طبیعی فارسی، تصاویر جذاب و زیرنویس هماهنگ. دیگر لازم نیست ساعت‌ها برای تدوین اولیه وقت بگذارید.
+
+---
+IMAGE: cinematic wide shot of a futuristic city at night, realistic movie scene, atmospheric lighting
+این فقط شروع ماجراست. آینده متعلق به کسانی است که یاد می‌گیرند از ابزارهای جدید استفاده کنند و ایده‌هایشان را به واقعیت تبدیل کنند.
